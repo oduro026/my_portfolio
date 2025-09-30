@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  margin-top: 5vh;
+
+}
+
+/* .left-section {
+  display: flex;
+  justify-self: start;
+} */
+
+.middle-section {
+  display: flex;
+  flex: 1;
+  max-width: 500px;
+}
+
+.header-nav {
+  margin-right: 10%;
+}
+
+
+
+.header div {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.header p {
+  color: rgba(40, 79, 189, 0.726);  font-weight: 600;
+}
+
+.header i {
+  color: rgba(40, 79, 189, 0.726);
+
+}
+
+.header-list {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.header-list a {
+  text-decoration: none;
+  color: rgb(83, 82, 82);
+}
+.header-list a:hover {
+  text-decoration: underline;
+  text-underline-offset: 10px;
+  color: rgba(40, 79, 189, 0.726); 
+  transition: all 0.2s;
+}
+
+#hamburger-menu-icon {
+  color: rgb(83, 82, 82);
+  align-self: center;
+  justify-self: flex-end;
+}
+#hamburger-menu-icon:hover {
+  color: rgba(40, 79, 189, 0.726);
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.sidebar {
+  position: fixed;
+  top: 5vh;
+  right: 0;
+  bottom: 20vh;
+  width: 250px;
+  display: none;
+  background-color: rgba(243, 243, 243, 0);
+  backdrop-filter: blur(10px);
+}
+
+
+.sidebar-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: flex-start;
+  align-items: flex-start; */
+  row-gap: 15px;
+  padding-left: 15px;
+}
+
+.sidebar-list li {
+  list-style: none;
+}
+.sidebar-list a {
+  text-decoration: none;
+  color: rgb(83, 82, 82);
+}
+.sidebar-list a:hover {
+  text-underline-offset: 10px;
+  color: rgba(40, 79, 189, 0.726);
+  transition: all 0.2s;
+}
+
+#close-icon {
+  font-size: 30px;
+  margin-top: 10px;
+  /* display: block; */
+  
+}

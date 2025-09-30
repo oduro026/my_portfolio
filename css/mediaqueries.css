@@ -1,0 +1,184 @@
+@media screen and (max-width: 600px) {
+
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .header {
+    font-size: 15px;
+  }
+
+  .header i {
+    font-size: 25px;
+    padding-left: 2.5rem;
+  }
+
+  .header p {
+    display: none;
+  }
+  .introduction-container img {
+    width: 150px;
+    height: 150px;
+    margin-bottom: 10px;
+  }
+  .introduction-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* margin-top: 15%; */
+    justify-content: center;
+    row-gap: 15px;
+  }
+
+  .second-p {
+    font-size: 1.25rem;
+  }
+
+  .third-p {
+    font-size: 1rem;
+  }
+  .about-me-container {
+    margin-top: 25vh;
+  }
+  .about-me-details {
+    flex-direction: column;
+    margin-top: 10vh;
+  }
+  .section-picture-container img {
+    width: 150px;
+  }
+  .about-me-text,
+  .education-details-container li,
+  p,
+  footer p {
+    font-size: 13px;
+  }
+  .detail-title {
+    font-size: 17px;
+  }
+
+  .hobbies-container {
+    padding: 30px 10px;
+    width: fit-content;
+  }
+
+  
+}
+
+@media (min-width: 601px) and (max-width: 850px) {
+
+  .header-nav {
+    font-size: 17px;
+    
+  }
+  .header p{
+    display: none;
+  }
+  .header i {
+    font-size: 30px;
+    padding-left: 2.5rem;
+  }
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .introduction-container img {
+    width: 200px;
+    height: 200px;
+    margin-bottom: 10px;
+  }
+
+  .introduction-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 150px;
+
+  }
+
+  .second-p {
+    font-size: 1.5rem;
+  }
+
+  .third-p {
+    font-size: 1.25rem;
+  }
+
+
+
+  .about-me-details {
+    flex-direction: column;
+    margin-top: 10vh;
+  }
+
+  .section-picture-container img {
+    width: 280px;
+  }
+
+  .about-me-text,
+  .education-details-container li,
+  p,
+  footer p {
+    font-size: 15px;
+  }
+
+  .detail-title {
+    font-size: 18px;
+  }
+
+  .hobbies-container {
+    padding: 30px 10px;
+    width: fit-content;
+  }
+  
+}
+
+@media (max-width: 850px) {
+
+  .hide-nav {
+      display: none;
+  }
+
+  .bottom-nav {
+    font-size: 17px;
+  }
+
+
+}
+@media (min-width: 850px) {
+  #hamburger-menu-icon {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .introduction-container {
+    margin-top: 150px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .sidebar {
+    width: 150px;
+    font-size: 13px;
+    bottom: 50vh;
+  }
+
+  .bottom-nav {
+    display: none;
+  }
+
+  
+
+}
+@media screen and (min-width: 450px) {
+  .sidebar {
+    bottom: 50vh;
+  }
+}

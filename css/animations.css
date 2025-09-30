@@ -1,0 +1,254 @@
+.introduction-animation {
+  animation: introduction-animation  1s linear forwards ;
+  opacity: 0;
+  animation-delay: 1s;
+  
+}
+
+.fade-out-animation {
+  animation: fade-out;
+  animation-timeline: view();
+  animation-range: exit -20vh;
+}
+
+.introduction-container img {
+  animation: imageAnimation 1s linear forwards;
+  animation-delay: 0.5s;
+  opacity: 0;
+}
+
+/* .emoji-animation {
+  animation: emojiAnimation 3s linear infinite;
+}
+
+@keyframes emojiAnimation {
+  from {
+    transform: rotate(0);
+  }
+
+  to {
+    opacity: 1;
+    transform: rotate(360deg);
+  }
+} */
+
+@keyframes imageAnimation {
+  from {
+    transform: translateX(-1000px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+    
+
+@keyframes introduction-animation {
+  /* from {
+    opacity: 0;
+  } */
+
+  to {
+    opacity: 1;
+  }
+  
+}
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+
+  to {
+    opacity: 0;
+  }
+}
+
+.my-name {
+  animation: nameAnimation 0.5s forwards linear;
+  animation-delay: 1.8s;
+  opacity: 0;
+
+}
+
+@keyframes nameAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-300px);
+  }
+  
+  20% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(0);
+  }
+  80% {
+    transform: translateY(-5px);
+  }
+  
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+}
+
+.heading-animation {
+  animation: fade-in both linear;
+  animation-timeline: view();
+  animation-range: 5% 40%;
+  /* animation-range: entry; */
+  /* opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1s ease, transform 1s ease; */
+}
+
+.about-me-details .section-picture-container img {
+  animation: profileAnimation 1s both linear;
+  animation-timeline: view();
+  animation-range: 7% 42%;
+  
+}
+
+@keyframes profileAnimation {
+  from {
+    opacity: 0;
+    transform: translateX(-1000px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.hobbies-animation {
+  /* animation: hobbiesAnimation both linear forwards; */
+  animation-timeline: view();
+  animation-range: 20% 30%;
+
+  
+}
+
+.text-animation {
+  animation: textAnimation both linear;
+  animation-timeline: view();
+  animation-range: 7% 42%;
+  
+}
+
+@keyframes textAnimation {
+  from {
+    transform: translateY(100px);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes hobbiesAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(-500px);
+  }
+
+  /* 20% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-10px);
+  }
+
+  60% {
+    transform: translateY(0);
+  }
+
+  80% {
+    transform: translateY(-5px);
+  } */
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* .section-animation:hover {
+
+  opacity: 1;
+  transform: translateY(0);
+} */
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-100px) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.education-section-animation {
+  animation: education-animation both linear;
+  animation-timeline: view();
+  animation-range-start: cover;
+  animation-range-end: contain;
+  /* opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 1s ease, transform 1s ease; */
+}
+
+@keyframes education-animation {
+  0% {
+    opacity: 0;
+    transform: translateY(100px) scale(0.5);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  
+}
+
+.general {
+  animation: fadeAllOut both linear;
+  animation-timeline: view();
+  animation-range: exit;
+
+}
+
+@keyframes fadeAllOut {
+  0% {
+    opacity: 1;
+    scale: 1;
+  }
+  25% {
+    opacity: 0.5;
+    scale: 0.5;
+  }
+  50% {
+    opacity: 0.25;
+    scale: 0;
+  }
+  100% {
+    opacity: 0;
+    scale: -1;
+  }
+}
+
+.link-container-animation {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+  transition-delay: 0.5s;
+}
+
+.link-container-animation.show {
+  opacity: 1;
+  transform: translateY(0);
+}
